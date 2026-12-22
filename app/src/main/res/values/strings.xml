@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Barcode Home Widget</string>
+    <string name="widget_label">Barcode</string>
+    <string name="widget_description">Show a scannable barcode on your home screen: Code39, Code128, QR, EAN-13, EAN-8 or UPC-A. You can hide the content text under the barcode.</string>
+    <string name="widget_config_title">Widget settings</string>
+
+    <string name="edit">Edit</string>
+    <string name="how_to_add_widget">How to add a widget</string>
+    <string name="add_barcode">Add barcode</string>
+    <string name="edit_mode_title">Edit barcode</string>
+    <string name="long_press_to_reorder">Long press to reorder</string>
+    <string name="empty_title">No barcodes yet</string>
+    <string name="empty_body">Add a barcode, then place its widget on your home screen.</string>
+    <string name="empty_add_button">Add your first barcode</string>
+
+    <string name="help_title">Add the widget to your home screen</string>
+    <string name="help_body">1. Long-press an empty area on your home screen and tap Widgets.\n\n2. Find “Barcode Home Widget” and drag the Barcode widget to your home screen.\n\n3. Pick a barcode. Turn off “Show content text under barcode” to hide the text under the barcode.\n\n4. Tap the barcode on the widget to blur it. Tap it again to show it.\n\n5. Tap the small full screen icon in the title bar of the widget to show the barcode large for easy scanning. The full screen view turns to landscape.\n\n6. To change a widget, tap its title bar or long-press it and tap Settings or Edit.\n\nYou can also resize a widget on the home screen.\n\nIf you delete a barcode by mistake, tap Undo on the message at the bottom of the screen.\n\nYour data is saved only on this phone. Use Export and Restore in the menu to keep a backup file.</string>
+
+    <string name="data_warning">Data is saved only on this phone. There is no automatic backup. If you reinstall the app or change to a new phone, you lose all barcodes. Use Export in the menu to save a backup file, and Restore to load it.</string>
+    <string name="export_data">Export data</string>
+    <string name="restore_data">Restore data</string>
+    <string name="export_file_name">barcode-home-widget-backup.json</string>
+    <string name="export_empty">No barcodes to export</string>
+    <string name="export_success">Backup file saved. Barcodes: %1$d</string>
+    <string name="export_failed">Could not save the backup file</string>
+    <string name="restore_failed">Could not restore. Pick a backup file made by this app.</string>
+    <string name="restore_success">Restore done. New barcodes: %1$d. Updated barcodes: %2$d.</string>
+
+    <string name="barcode_saved">Barcode saved</string>
+    <string name="barcode_deleted">Barcode deleted</string>
+    <string name="barcode_restored">Barcode restored</string>
+    <string name="undo">Undo</string>
+
+    <string name="back">Back</string>
+    <string name="fullscreen_title">Scan barcode</string>
+    <string name="show_fullscreen">Show full screen</string>
+    <string name="fullscreen_barcode_description">Large barcode for %1$s</string>
+
+    <string name="preview">Preview</string>
+    <string name="barcode_field_hint">Barcode</string>
+    <string name="show_content_on_widget">Show content text under barcode</string>
+    <string name="show_content_on_widget_desc">Turn off to hide the text on this widget. Only the title and barcode will show.</string>
+    <string name="show_content_on_widget_editor_desc">Turn off to hide the text on every home screen widget for this barcode. Only the title and barcode will show.</string>
+    <string name="widget_preview_title">Barcode title</string>
+    <string name="widget_preview_content">Content text</string>
+    <string name="widget_config_note">Long-press the widget on your home screen and tap Settings to change these options later. You can also resize the widget.</string>
+    <string name="save_widget">Save widget</string>
+    <string name="update_widget">Update widget</string>
+    <string name="config_empty_title">No barcodes yet</string>
+    <string name="config_empty_body">Create a barcode to use in this widget.</string>
+    <string name="create_barcode">Create barcode</string>
+
+    <string name="dialog_create_title">Create barcode</string>
+    <string name="dialog_edit_title">Edit barcode</string>
+    <string name="title_label">Title</string>
+    <string name="content_label">Content</string>
+    <string name="title_background_color">Title background color</string>
+    <string name="format_code39">Code39</string>
+    <string name="format_code128">Code128</string>
+    <string name="format_qr">QrCode</string>
+    <string name="format_ean13">EAN-13</string>
+    <string name="format_ean8">EAN-8</string>
+    <string name="format_upca">UPC-A</string>
+    <string name="format_hint_code39">A-Z, 0-9, space and - . $ / + %. Use Code128 for lowercase.</string>
+    <string name="format_hint_code128">Letters, numbers and punctuation. Keeps uppercase and lowercase as typed.</string>
+    <string name="format_hint_qr">Any text, including long text, accents and symbols.</string>
+    <string name="format_hint_ean13">12 or 13 digits, for retail goods. Type 12 digits and the app adds the check digit.</string>
+    <string name="format_hint_ean8">7 or 8 digits, for small retail goods. Type 7 digits and the app adds the check digit.</string>
+    <string name="format_hint_upca">11 or 12 digits, for retail goods in North America. Type 11 digits and the app adds the check digit.</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="delete">Delete</string>
+    <string name="delete_barcode_title">Delete barcode?</string>
+    <string name="delete_barcode_message">This barcode will be removed. Widgets that show it will ask you to choose another barcode.</string>
+
+    <string name="widget_missing_title">Barcode not found</string>
+    <string name="widget_missing_body">Tap to choose a barcode for this widget.</string>
+    <string name="widget_no_barcode_title">No barcode yet</string>
+    <string name="widget_no_barcode_body">Tap to open the app and add a barcode.</string>
+    <string name="widget_barcode_description">Barcode for %1$s. Tap to blur.</string>
+    <string name="widget_barcode_blurred_description">Barcode for %1$s is blurred. Tap to show.</string>
+</resources>
